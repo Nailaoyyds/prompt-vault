@@ -1,0 +1,24 @@
+{
+  "name": "prompt-vault",
+  "version": "0.1.0",
+  "description": "Manage, test, and version-control your AI prompts like code",
+  "main": "src/cli.js",
+  "bin": {
+    "prompt-vault": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js"
+  },
+  "keywords": [
+    "ai",
+    "prompts",
+    "llm",
+    "cli",
+    "developer-tools"
+  ],
+  "author": "Nailaoyyds",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
