@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Node.js](https://img.shields.io/badge/Node.js-16+-green.svg)](https://nodejs.org/)
-[![Status](https://img.shields.io/badge/status-active-brightgreen.svg)](https://github.com/Nailaoyyds/prompt-vault)
+[![Status](https://img.shields.io/badge/status-active-brightgreen.svg)](https://github.com/Ch33syNai1a0/prompt-vault)
 
 <p align="center">
   <strong>English</strong>
@@ -68,7 +68,7 @@ prompt-vault test my-prompt
 
 ```bash
 # Clone and install globally
-git clone https://github.com/Nailaoyyds/prompt-vault.git
+git clone https://github.com/Ch33syNai1a0/prompt-vault.git
 cd prompt-vault
 npm install -g .
 ```
